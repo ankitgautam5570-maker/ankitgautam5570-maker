@@ -1,4 +1,12 @@
-## Hi there 👋
+# Hi 👋, I'm Himanshu
+
+### A passionate BCA Student & Web Developer from India
+
+- 🎓 Currently pursuing **BCA**
+- 💻 Focused on **Frontend & Web Development**
+- 🌐 Building **Clean, Responsive & Modern Websites**
+- 🛠️ Learning **HTML, CSS, JavaScript & Web Technologies**
+
 
 <!--
 **ankitgautam5570-maker/ankitgautam5570-maker** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
