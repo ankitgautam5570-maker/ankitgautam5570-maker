@@ -5,8 +5,9 @@
 - 🎓 Currently pursuing **BCA**
 - 💻 Focused on **Frontend & Web Development**
 - 🌐 Building **Clean, Responsive & Modern Websites**
-- 🛠️ Learning **HTML, CSS, JavaScript & Web Technologies**
+- 🌱 Continuously learning new **Web Technologies**
 
+---
 
 <!--
 **ankitgautam5570-maker/ankitgautam5570-maker** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
